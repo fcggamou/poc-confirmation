@@ -1,2 +1,2 @@
 def target():
-    return None
+    return "unset"
